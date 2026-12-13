@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9d8c7dcbfa98d814fb37c44aa2f1f2d3, type: 3}
+  m_Name: Floor3_SoftwareDev
+  m_EditorClassIdentifier: Assembly-CSharp::FloorConfig
+  floorNumber: 3
+  theme: 2
+  displayName: Software Development
+  description: 
+  ambientTint: {r: 1, g: 1, b: 1, a: 1}
+  fogColor: {r: 0.01, g: 0.08, b: 0.02, a: 1}
+  fogDensity: 0.04
+  exposureMultiplier: 1
+  directionalLightColor: {r: 1, g: 1, b: 1, a: 1}
+  directionalLightIntensity: 1
+  overrideSkybox: 0
+  skyboxOverride: {fileID: 0}
+  ambientLoop: {fileID: 0}
+  ambientVolume: 0.4
+  sceneName: Floor3_SoftwareDev
+  playerSpawnPosition: {x: 9, y: -2.3, z: 35.5}
+  playerSpawnRotation: {x: 0, y: 0, z: 0}
+  departmentCode: 
+  hasPuzzle: 0
+  isLocked: 0
+  requiredFloor: -1
